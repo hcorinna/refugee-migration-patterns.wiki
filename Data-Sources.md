@@ -12,6 +12,7 @@
 
 ## Countries
 * [UNHCR - Country list](http://data.unhcr.org/wiki/index.php/Get-countries-list.html)
+* [Polygons as GeoJSON](https://datahub.io/core/geo-countries#resource-countries)
 
 ## Demographics
 * [UNHCR - sex, age, location within country of residence](http://popstats.unhcr.org/en/demographics)
