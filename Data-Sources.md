@@ -5,7 +5,7 @@
 :o: data is not in the `data` folder yet
 
 ## Refugees
-* :heavy_check_mark: [UNCHR - Asylum Seekers Monthly](http://popstats.unhcr.org/en/asylum_seekers_monthly)
+:heavy_check_mark: [UNCHR - Asylum Seekers Monthly](http://popstats.unhcr.org/en/asylum_seekers_monthly)
 
 ## Resettlement
 * ✔️ : [UNHCR data](https://www.unhcr.org/resettlement-data.html) or on [data.world](https://data.world/unhcr/resettlement)
