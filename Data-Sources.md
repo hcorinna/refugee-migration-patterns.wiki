@@ -20,4 +20,4 @@
 * :heavy_check_mark: [Polygons as GeoJSON](https://datahub.io/core/geo-countries#resource-countries)
 
 ## Demographics
-* :o: [UNHCR - sex, age, location within country of residence](http://popstats.unhcr.org/en/demographics)
+* :heavy_check_mark: [UNHCR - sex, age, location within country of residence](http://popstats.unhcr.org/en/demographics)
