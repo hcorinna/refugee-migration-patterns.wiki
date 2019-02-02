@@ -5,8 +5,10 @@
 ## Resettlement
 * [UNHCR data](https://www.unhcr.org/resettlement-data.html) or on [data.world](https://data.world/unhcr/resettlement)
 
-## Freedom Index
-* [Fraser Institute](https://www.fraserinstitute.org/resource-file?nid=12574&fid=11182)
+## Country Profiles
+* [Fraser Institute - Freedom Index](https://www.fraserinstitute.org/resource-file?nid=12574&fid=11182)
+* [UNDP - Human Development Index (HDI)](http://hdr.undp.org/en/indicators/137506#)
+* [UNDP, HDRO and OPHI - Multidimensional Poverty Index(MPI)](http://hdr.undp.org/en/2018-MPI)
 
 ## Countries
 * [UNHCR - Country list](http://data.unhcr.org/wiki/index.php/Get-countries-list.html)
