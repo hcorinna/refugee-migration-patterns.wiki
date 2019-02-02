@@ -1,8 +1,8 @@
 **Key**
 
-:heavy_check_mark: data is already included in the data folder
+:heavy_check_mark: data is already included in the `data` folder
 
-:o: data is not in the data folder yet
+:o: data is not in the `data` folder yet
 
 ## Refugees
 * :heavy_check_mark: [UNCHR - Asylum Seekers Monthly](http://popstats.unhcr.org/en/asylum_seekers_monthly)
