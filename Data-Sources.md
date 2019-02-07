@@ -5,10 +5,10 @@
 ⭕️  data is not in the `data` folder yet
 
 ## Refugees
-✔️  [UNCHR - Asylum Seekers Monthly](http://popstats.unhcr.org/en/asylum_seekers_monthly)
+* ✔️  [UNCHR - Asylum Seekers Monthly](http://popstats.unhcr.org/en/asylum_seekers_monthly)
 
 ## Resettlement
-✔️  [UNHCR data](https://www.unhcr.org/resettlement-data.html) or on [data.world](https://data.world/unhcr/resettlement)
+* ✔️  [UNHCR data](https://www.unhcr.org/resettlement-data.html) or on [data.world](https://data.world/unhcr/resettlement)
 
 ## Country Profiles
 * ✔️  [Fraser Institute - Freedom Index](https://www.fraserinstitute.org/resource-file?nid=12574&fid=11182)
